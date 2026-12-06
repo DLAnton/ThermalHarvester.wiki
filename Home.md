@@ -6,8 +6,6 @@ fertilizer and can keep the farmland watered. IC2 crop sticks are supported.
 
 Not affiliated with or endorsed by Team CoFH.
 
-![Crop Harvester in the middle of its field](https://raw.githubusercontent.com/DLAnton/ThermalHarvester/main/docs/images/cover.jpg)
-
 ## Pages
 
 * [[Crop Harvester]]: how the machine works, levels, fertilizer, augments, recipes
@@ -29,4 +27,5 @@ Not affiliated with or endorsed by Team CoFH.
 
 * [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/thermal-harvester)
 * [Releases on GitHub](https://github.com/DLAnton/ThermalHarvester/releases)
+* [Source code](https://github.com/DLAnton/ThermalHarvester)
 * [Report a bug](https://github.com/DLAnton/ThermalHarvester/issues)
